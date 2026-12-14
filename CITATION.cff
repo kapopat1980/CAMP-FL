@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CAMP-FL: Context-Aware Meta-Personalised Federated Learning (code and results)"
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+authors:
+  - family-names: Popat
+    given-names: Kalpesh
+    affiliation: "Faculty of Computer Applications, Marwadi University, Rajkot, India"
+    orcid: "https://orcid.org/0000-0002-3818-3717"
+  - family-names: Meva
+    given-names: Divyakant
+    affiliation: "Faculty of Computer Applications, Marwadi University, Rajkot, India"
+    orcid: "https://orcid.org/0000-0001-8804-7337"
+keywords: [federated learning, personalised federated learning, meta-learning, mixture of experts, mobile computing]

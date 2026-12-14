@@ -1,0 +1,42 @@
+{
+ "keyboard": {
+  "task": "next-char",
+  "classes": 65,
+  "ctx": 20,
+  "clients": 99,
+  "n_tr": 147145,
+  "n_va": 38966,
+  "n_te": 59068
+ },
+ "health": {
+  "task": "activity",
+  "classes": 6,
+  "features": 55,
+  "clients": 36,
+  "n_tr": 15866,
+  "n_va": 3670,
+  "n_te": 6603
+ },
+ "recsys": {
+  "task": "like",
+  "classes": 2,
+  "buckets": 2048,
+  "genres": 26,
+  "pos_rate": 0.4194617630810512,
+  "clients": 691,
+  "n_tr": 38013,
+  "n_va": 9597,
+  "n_te": 16218
+ },
+ "recsys_long": {
+  "task": "like",
+  "classes": 2,
+  "buckets": 2048,
+  "genres": 28,
+  "pos_rate": 0.41545411566948576,
+  "clients": 1772,
+  "n_tr": 228444,
+  "n_va": 57334,
+  "n_te": 96146
+ }
+}

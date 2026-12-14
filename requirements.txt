@@ -1,0 +1,5 @@
+jax>=0.4.30        # CPU: pip install "jax[cpu]"; GPU (Kaggle/Colab): pip install "jax[cuda12]"
+numpy
+scipy
+matplotlib
+dp-accounting      # privacy accounting for the differential-privacy study
